@@ -32,7 +32,7 @@ Important rules:
 
 
 AUTOCOMPLETE_SYSTEM_PROMPT = "Return ONLY code. No explanations. Professional clean code. No stories/examples"
-GITHUB_URL = "https://github.com/your-username/AI613-Proxy"
+GITHUB_URL = "https://github.com/AutoDidact613/LocalProxy-613"
 
 def print_banner():
     # באנר AI613 בצהוב
