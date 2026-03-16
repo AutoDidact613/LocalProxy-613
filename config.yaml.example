@@ -1,0 +1,18 @@
+# AI613 Proxy Configuration Example
+# Rename this file to 'config.yaml' and fill in your API keys.
+
+model_list:
+  - model_name: gpt-4o-mini
+    litellm_params:
+      model: openai/gpt-4o-mini
+      api_key: sk-proj-YOUR_OPENAI_KEY_HERE
+
+  - model_name: claude-3-5-sonnet
+    litellm_params:
+      model: anthropic/claude-3-5-sonnet-20240620
+      api_key: sk-ant-api03-YOUR_ANTHROPIC_KEY_HERE
+
+  - model_name: gemini-1.5-pro
+    litellm_params:
+      model: gemini/gemini-1.5-pro
+      api_key: YOUR_GEMINI_API_KEY_HERE
